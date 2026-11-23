@@ -9,11 +9,6 @@ template:
 
 development:
   mode: auto
-navbar:
-  structure:
-    left: [intro, reference, articles]
-    right: [search, github]
-
 reference:
   - title: "Parsers"
     desc: "Functions for reading molecular pathology data files"
@@ -48,7 +43,7 @@ reference:
       - mp_summary
       - mp_search
 
-  - title: "Visualization"
+  - title: "Visualisation"
     desc: "Publication-ready plots"
     contents:
       - mp_plot_variant_landscape
