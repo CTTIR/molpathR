@@ -36,7 +36,7 @@ summary(parsed)
 #> ── molpath_parsed Summary ──────────────────────────────────────────────────────
 #> ℹ Source type: "survival"
 #> ℹ Source file: example.csv
-#> ℹ Parsed: "2026-11-24 15:00:49"
+#> ℹ Parsed: "2026-12-02 10:16:35"
 #> ℹ Dimensions: 1 row x 2 columns
 #> 
 #> ── Column Details ──
