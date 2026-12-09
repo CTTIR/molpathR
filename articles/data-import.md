@@ -199,12 +199,12 @@ mp_save_db(linked, saved)
 #> • Patients with reports: 0%
 #> • Patients with clinical: 100%
 #> • Patients with survival: 100%
-#> ✔ Database saved to /tmp/RtmpiKRZsx/molpath-example-20071a18d4ae/database.rds (1.2 KB).
+#> ✔ Database saved to /tmp/RtmpVKkbXt/molpath-example-23aa2f167477/database.rds (1.2 KB).
 restored <- mp_load_db(saved)
 #> 
 #> ── Loading molpath database ──
 #> 
-#> ✔ Database loaded from /tmp/RtmpiKRZsx/molpath-example-20071a18d4ae/database.rds.
+#> ✔ Database loaded from /tmp/RtmpVKkbXt/molpath-example-23aa2f167477/database.rds.
 #> ℹ Contents: 2 patients, 2 samples, 1 variant, 0 reports, 2 clinical records, 2 survival records.
 identical(restored, linked)
 #> [1] TRUE
