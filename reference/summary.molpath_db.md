@@ -62,6 +62,6 @@ summary(db)
 #> 
 #> ── Metadata ──
 #> 
-#> ℹ Created: "2026-12-02 10:16:35"
+#> ℹ Created: "2026-12-09 12:34:20"
 #> ℹ Source files: 0
 ```

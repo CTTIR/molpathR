@@ -36,7 +36,7 @@ print(parsed)
 #> ── molpath_parsed ──────────────────────────────────────────────────────────────
 #> ℹ Source type: "survival"
 #> ℹ Source file: example.csv
-#> ℹ Parsed: "2026-12-02 10:16:34"
+#> ℹ Parsed: "2026-12-09 12:34:20"
 #> ℹ Data: 1 row x 2 columns
 #> ℹ Columns: patient_id and os_months
 #> ℹ Completeness: "100%"

@@ -39,6 +39,6 @@ print(db)
 #> ℹ survival: 10 records x 5 columns
 #> ℹ Sample date range: 2021-08-02 to 2025-10-19
 #> ℹ Overall completeness: "93.3%"
-#> ℹ Created: "2026-12-02 10:16:34"
+#> ℹ Created: "2026-12-09 12:34:19"
 #> ℹ Source files: 0
 ```

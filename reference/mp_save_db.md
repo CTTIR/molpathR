@@ -47,6 +47,6 @@ mp_save_db(db, tmp)
 #> • Patients with reports: 100%
 #> • Patients with clinical: 100%
 #> • Patients with survival: 100%
-#> ✔ Database saved to /tmp/RtmpFsUEvi/file1c694dbb58dc.rds (38.3 KB).
+#> ✔ Database saved to /tmp/RtmpgONHnE/file1cdc1c2f4fc.rds (38.3 KB).
 unlink(tmp)
 ```

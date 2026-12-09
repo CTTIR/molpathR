@@ -32,7 +32,7 @@ utils::write.csv(data.frame(
   date = c("2025-01-10", "2025-01-10")
 ), clin_file, row.names = FALSE)
 result <- mp_read_nexus_clinical(clin_file)
-#> ℹ Reading Nexus clinical export: file1c691c0e6b62.csv
+#> ℹ Reading Nexus clinical export: file1cdc33eb03a.csv
 #> ✔ Parsed 2 clinical record(s)
 result$data
 #> # A tibble: 2 × 6
