@@ -12,7 +12,8 @@ Description: Ingests, links, queries and visualises molecular pathology data
     used when installed.
 Version: 0.2.0
 Authors@R: c(
-    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph")),
+    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin")),
     person("Ute", "Mauer", role = "aut"),
     person("Yasir Arafat", "Tamal", role = "aut"),
     person("Hanno", "Witte", role = "aut"),
