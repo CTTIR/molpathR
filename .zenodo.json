@@ -5,7 +5,8 @@
   "description": "<p>molpathR supports local exploratory integration of explicitly identified molecular pathology records, interpreted variants, report text, clinical measurements and survival outcomes. It preserves source fields and reports incomplete links. FASTQ and BAM readers expose raw reads and alignments separately; they do not perform variant calling. The Shiny application provides linked cohort queries and visualizations. Clinical diagnostic qualification and vendor-specific production interoperability are outside the verified scope.</p>",
   "creators": [
     {
-      "name": "Heller, R."
+      "name": "Heller, R.",
+      "affiliation": "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"
     }
   ],
   "contributors": [],

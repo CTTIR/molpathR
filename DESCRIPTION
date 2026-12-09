@@ -12,7 +12,8 @@ Description: Ingests, links, queries and visualises molecular pathology data
     used when installed.
 Version: 0.2.0
 Authors@R: person("R.", "Heller", email = "raban.heller@uni-ulm.de",
-    role = c("aut", "cre", "cph"))
+    role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"))
 License: MIT + file LICENSE
 URL: https://github.com/CTTIR/molpathR, https://cttir.github.io/molpathR/
 BugReports: https://github.com/CTTIR/molpathR/issues
