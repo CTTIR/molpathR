@@ -34,9 +34,9 @@ mp_run_app()
 
 ### Tab 1: Database
 
-The home tab lets you upload data files or load the example database. It
-shows summary cards (number of patients, samples, variants, reports) and
-a table of loaded data layers. Non-RDS files are staged using their
+On the home tab, either upload data files or load the example database.
+It shows summary cards (number of patients, samples, variants, reports)
+and a table of loaded data layers. Non-RDS files are staged using their
 original filenames; a batch replaces session state only after every file
 has parsed and validated. A failed upload retains the previous database.
 Upload one database RDS by itself to replace the current database.
@@ -74,14 +74,14 @@ patient. Click a row to view the full report text in a detail panel.
 Interactive Kaplan-Meier curves with options for overall or
 progression-free survival. Stratify by diagnosis, sex, or any gene
 mutation status. Displays log-rank p-values and median survival
-statistics. Gene selection from the Variants tab automatically
-propagates here. Gene groups mean **recorded variant** and **no recorded
-variant**. The database does not provide gene-level assay coverage: no
-recorded variant is not proof of a negative assay or wild-type genotype.
-The curve, summary and CSV use the same outcome and grouping records;
-missing outcome/group values cannot contribute to that analysis.
-Survival always uses the full cohort, independent of the Patients-tab
-selection.
+statistics. The selection of genes in the Variants tab is transferred
+automatically to this view. Gene groups mean **recorded variant** and
+**no recorded variant**. The database does not provide gene-level assay
+coverage: no recorded variant is not proof of a negative assay or
+wild-type genotype. The curve, summary and CSV use the same outcome and
+grouping records; missing outcome/group values cannot contribute to that
+analysis. Survival always uses the full cohort, independent of the
+Patients-tab selection.
 
 ### Tab 6: Export
 

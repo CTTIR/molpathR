@@ -18,12 +18,12 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Scope
 
-The six linked tables contain patients, samples, interpreted variants,
-reports, clinical measurements and survival outcomes. Readers retain
-source observations; the database does not infer patient identity,
-annotation, pathogenicity or assay coverage from absent fields. Raw
-FASTQ reads and BAM alignments remain inspectable reader results and
-cannot be added as interpreted variants.
+Data on patients, samples, interpreted variants, reports, clinical
+measurements and survival outcomes are recorded in six linked tables.
+Readers retain source observations; the database does not infer patient
+identity, annotation, pathogenicity or assay coverage from absent
+fields. Raw FASTQ reads and BAM alignments remain inspectable reader
+results and cannot be added as interpreted variants.
 
 ## A runnable import
 
@@ -159,11 +159,11 @@ assay-coverage model.
 
 The generic report templates are not vendor-certified. XML without a
 known link and PDF text can remain incomplete report evidence; inspect
-it before assigning an identity. The complete extracted PDF pages and
-text are retained in parser metadata; report summaries use the full text
-even when heuristic sections omit a heading. Image-only PDF reports
-require an external, verified transcription or OCR process. FASTQ/BAM
-database integration is refused because alignment and variant
+it before assigning an identity. The parser metadata retain the complete
+extracted PDF pages and text. Report summaries use the full text even if
+a heading is omitted during heuristic section identification. Image-only
+PDF reports require an external, verified transcription or OCR process.
+FASTQ/BAM database integration is refused because alignment and variant
 interpretation are separate tasks. The raw reader results remain usable.
 
 For an extensionless uploaded file, pass its original filename using
@@ -197,12 +197,12 @@ mp_save_db(linked, saved)
 #> • Patients with reports: 0%
 #> • Patients with clinical: 100%
 #> • Patients with survival: 100%
-#> ✔ Database saved to /tmp/RtmpesKATT/molpath-example-1d1c39ead8a6/database.rds (1.2 KB).
+#> ✔ Database saved to /tmp/Rtmpvyc8GL/molpath-example-1c7a6a3460f6/database.rds (1.2 KB).
 restored <- mp_load_db(saved)
 #> 
 #> ── Loading molpath database ──
 #> 
-#> ✔ Database loaded from /tmp/RtmpesKATT/molpath-example-1d1c39ead8a6/database.rds.
+#> ✔ Database loaded from /tmp/Rtmpvyc8GL/molpath-example-1c7a6a3460f6/database.rds.
 #> ℹ Contents: 2 patients, 2 samples, 1 variant, 0 reports, 2 clinical records, 2 survival records.
 identical(restored, linked)
 #> [1] TRUE

@@ -18,8 +18,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Overview
 
-All molpathR plot functions return ggplot2 objects, so you can customise
-them with standard ggplot2 syntax.
+All plotting functions in molpathR return ggplot2 objects. The resulting
+figures can be modified using standard ggplot2 syntax.
 
 ``` r
 
