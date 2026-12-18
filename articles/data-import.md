@@ -5,8 +5,6 @@ logo](figures/logo-dark.svg)
 
 [![R-CMD-check](https://github.com/CTTIR/molpathR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/molpathR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/molpathR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/molpathR/)
-[![CRAN
-status](https://www.r-pkg.org/badges/version/molpathR)](https://CRAN.R-project.org/package=molpathR)
 [![Codecov test
 coverage](https://codecov.io/gh/CTTIR/molpathR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/molpathR?branch=main)
 [![CRAN
@@ -199,12 +197,12 @@ mp_save_db(linked, saved)
 #> • Patients with reports: 0%
 #> • Patients with clinical: 100%
 #> • Patients with survival: 100%
-#> ✔ Database saved to /tmp/RtmpnySfIm/molpath-example-1d884f37c035/database.rds (1.2 KB).
+#> ✔ Database saved to /tmp/RtmpesKATT/molpath-example-1d1c39ead8a6/database.rds (1.2 KB).
 restored <- mp_load_db(saved)
 #> 
 #> ── Loading molpath database ──
 #> 
-#> ✔ Database loaded from /tmp/RtmpnySfIm/molpath-example-1d884f37c035/database.rds.
+#> ✔ Database loaded from /tmp/RtmpesKATT/molpath-example-1d1c39ead8a6/database.rds.
 #> ℹ Contents: 2 patients, 2 samples, 1 variant, 0 reports, 2 clinical records, 2 survival records.
 identical(restored, linked)
 #> [1] TRUE

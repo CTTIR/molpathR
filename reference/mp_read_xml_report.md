@@ -40,8 +40,8 @@ result
 #> 
 #> ── molpath_parsed ──────────────────────────────────────────────────────────────
 #> ℹ Source type: "xml_report"
-#> ℹ Source file: /tmp/Rtmp3mcaJU/molpathR-example/xml/SAM-2024-0001_report.xml
-#> ℹ Parsed: "2026-12-18 10:39:31"
+#> ℹ Source file: /tmp/RtmpottpHo/molpathR-example/xml/SAM-2024-0001_report.xml
+#> ℹ Parsed: "2026-12-18 10:57:30"
 #> ℹ Data: 7 rows x 10 columns
 #> ℹ Columns: patient_id, patient_name, sample_id, sample_type, gene, variant, classification, vaf, evidence, and therapeutic
 #> ℹ Completeness: "60%"
