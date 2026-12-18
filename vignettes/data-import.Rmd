@@ -34,7 +34,6 @@ resource_files:
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/CTTIR/molpathR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/molpathR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/molpathR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/molpathR/)
-[![CRAN status](https://www.r-pkg.org/badges/version/molpathR)](https://CRAN.R-project.org/package=molpathR)
 [![Codecov test coverage](https://codecov.io/gh/CTTIR/molpathR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/molpathR?branch=main)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/molpathR)](https://cran.r-project.org/package=molpathR)
 [![CRAN downloads total](https://cranlogs.r-pkg.org/badges/grand-total/molpathR)](https://cran.r-project.org/package=molpathR)
@@ -51,11 +50,12 @@ knitr::opts_chunk$set(
 
 ## Scope
 
-The six linked tables contain patients, samples, interpreted variants, reports,
-clinical measurements and survival outcomes. Readers retain source observations;
-the database does not infer patient identity, annotation, pathogenicity or assay
-coverage from absent fields. Raw FASTQ reads and BAM alignments remain inspectable
-reader results and cannot be added as interpreted variants.
+Data on patients, samples, interpreted variants, reports, clinical
+measurements and survival outcomes are recorded in six linked tables. Readers
+retain source observations; the database does not infer patient identity,
+annotation, pathogenicity or assay coverage from absent fields. Raw FASTQ
+reads and BAM alignments remain inspectable reader results and cannot be added
+as interpreted variants.
 
 ## A runnable import
 
@@ -142,13 +142,14 @@ gene: the package has no assay-coverage model.
 | `mp_read_bam()` | Explicit alignment fields, optionally restricted to one genomic region |
 | `mp_read_auto()` | Recognised source schema; unrecognised or ambiguous tabular layouts raise an error |
 
-The generic report templates are not vendor-certified. XML without a known link
-and PDF text can remain incomplete report evidence; inspect it before assigning
-an identity. The complete extracted PDF pages and text are retained in parser metadata; report
-summaries use the full text even when heuristic sections omit a heading.
-Image-only PDF reports require an external, verified transcription
-or OCR process. FASTQ/BAM database integration is refused because alignment and
-variant interpretation are separate tasks. The raw reader results remain usable.
+The generic report templates are not vendor-certified. XML without a known
+link and PDF text can remain incomplete report evidence; inspect it before
+assigning an identity. The parser metadata retain the complete extracted PDF
+pages and text. Report summaries use the full text even if a heading is
+omitted during heuristic section identification. Image-only PDF reports
+require an external, verified transcription or OCR process. FASTQ/BAM database
+integration is refused because alignment and variant interpretation are
+separate tasks. The raw reader results remain usable.
 
 For an extensionless uploaded file, pass its original filename using
 `mp_read_auto(path, source_name = "clinical.csv")`. Dispatch uses a disposable
