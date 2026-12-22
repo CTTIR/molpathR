@@ -44,10 +44,10 @@ graphics::text(0.02, c(0.9, 0.8, 0.7, 0.6), adj = 0, labels = c(
   "Interpretation: pathogenic variant"
 ))
 grDevices::dev.off()
-#> agg_record_19517cba7c3e 
+#> agg_record_1d401423a31e 
 #>                       2 
 result <- mp_read_pdf_report(pdf_file)
-#> ℹ Reading PDF report: file19513e5cffcd.pdf (template: generic)
+#> ℹ Reading PDF report: file1d40566335df.pdf (template: generic)
 #> ✔ Extracted 3 section(s) from PDF report
 result$data
 #> # A tibble: 3 × 2

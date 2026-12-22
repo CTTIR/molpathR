@@ -3,6 +3,9 @@
 ![molpathR logo](figures/logo.svg)![molpathR
 logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889946` is reserved for `molpathR` and
+will resolve after publication.
+
 [![R-CMD-check](https://github.com/CTTIR/molpathR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/molpathR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/molpathR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/molpathR/)
 [![Codecov test

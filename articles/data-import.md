@@ -3,6 +3,9 @@
 ![molpathR logo](figures/logo.svg)![molpathR
 logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889946` is reserved for `molpathR` and
+will resolve after publication.
+
 [![R-CMD-check](https://github.com/CTTIR/molpathR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/molpathR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/molpathR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/molpathR/)
 [![Codecov test
@@ -197,12 +200,12 @@ mp_save_db(linked, saved)
 #> • Patients with reports: 0%
 #> • Patients with clinical: 100%
 #> • Patients with survival: 100%
-#> ✔ Database saved to /tmp/Rtmpvyc8GL/molpath-example-1c7a6a3460f6/database.rds (1.2 KB).
+#> ✔ Database saved to /tmp/RtmpmzmAD0/molpath-example-206647c3a121/database.rds (1.2 KB).
 restored <- mp_load_db(saved)
 #> 
 #> ── Loading molpath database ──
 #> 
-#> ✔ Database loaded from /tmp/Rtmpvyc8GL/molpath-example-1c7a6a3460f6/database.rds.
+#> ✔ Database loaded from /tmp/RtmpmzmAD0/molpath-example-206647c3a121/database.rds.
 #> ℹ Contents: 2 patients, 2 samples, 1 variant, 0 reports, 2 clinical records, 2 survival records.
 identical(restored, linked)
 #> [1] TRUE

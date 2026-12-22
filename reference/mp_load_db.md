@@ -44,12 +44,12 @@ mp_save_db(db, tmp)
 #> • Patients with reports: 100%
 #> • Patients with clinical: 100%
 #> • Patients with survival: 100%
-#> ✔ Database saved to /tmp/Rtmp7VDdf1/file195115f588f3.rds (38.3 KB).
+#> ✔ Database saved to /tmp/RtmpEhgQle/file1d4065b1110d.rds (38.3 KB).
 db2 <- mp_load_db(tmp)
 #> 
 #> ── Loading molpath database ──
 #> 
-#> ✔ Database loaded from /tmp/Rtmp7VDdf1/file195115f588f3.rds.
+#> ✔ Database loaded from /tmp/RtmpEhgQle/file1d4065b1110d.rds.
 #> ℹ Contents: 5 patients, 11 samples, 2011 variants, 11 reports, 20 clinical records, 5 survival records.
 unlink(tmp)
 ```
